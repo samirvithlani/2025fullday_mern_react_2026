@@ -12,6 +12,8 @@ import { MapDemo4 } from './components/MapDemo4'
 import { Route, Router, Routes } from 'react-router-dom'
 import { HotstarHome } from './components/hotstar/HotstarHome'
 import { HotstarMovis } from './components/hotstar/HotstarMovis'
+import { HotstarDashboard } from './components/hotstar/HotstarDashboard'
+import { Navbar } from './components/Navbar'
 //import './App.css'
 
 function App() {
@@ -20,7 +22,9 @@ function App() {
 
   return (
     <div>
+      <Navbar></Navbar>
       <Routes>
+          <Route path='/' element ={<HotstarDashboard/>}></Route>
           <Route path='/home' element ={<HotstarHome/>}></Route>
           <Route path='/movies' element={<HotstarMovis/>} ></Route>
       </Routes>

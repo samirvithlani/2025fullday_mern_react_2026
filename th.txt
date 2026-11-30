@@ -100,3 +100,27 @@ app.jsx -->
 <Route>
 
 repete for HottstarMovies
+
+<a href:
+
+<Link to=""
+
+30-11-2026:
+imple:
+
+app.js:
+create component HotstarDashboard.jsx --> app.js -->routes = path = "/"
+
+
+Create component : Navbar --> components folder-
+-->load navbar in app.js outside of routes
+goto bootstrap navbar and copy it,,,
+
+edit..
+
+<a href ="/home">
+<a href ="/movies">
+
+ check it-->
+
+edit a href to link to in Navbar.jsx
