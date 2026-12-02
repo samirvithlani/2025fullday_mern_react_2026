@@ -16,6 +16,7 @@ import { HotstarDashboard } from './components/hotstar/HotstarDashboard'
 import { Navbar } from './components/Navbar'
 import { Error404 } from './components/Error404'
 import { Watch } from './components/hotstar/Watch'
+import { HotstarShows } from './components/hotstar/HotstarShows'
 //import './App.css'
 
 function App() {
@@ -29,6 +30,7 @@ function App() {
           <Route path='/' element ={<HotstarDashboard/>}></Route>
           <Route path='/home' element ={<HotstarHome/>}></Route>
           <Route path='/movies' element={<HotstarMovis/>} ></Route>
+          <Route path='/shows' element  ={<HotstarShows/>}></Route>
           <Route path='/watch/:name' element ={<Watch/>}></Route>
           {/* <Route path='/*' element ={<h1>ERROR 404</h1>}></Route> */}
           <Route path='/*' element ={<Error404/>}></Route>
