@@ -124,3 +124,22 @@ edit..
  check it-->
 
 edit a href to link to in Navbar.jsx
+
+
+create compnent name: Teams:
+get ipl team data from Ai:
+iterate it:
+
+when click on team:
+open TeamDetail compoannt and pass id in url
+
+
+data = [{
+  id:1,name:"CSK"
+}]
+
+
+if no trophy 0: No trophy
+:
+player table:
+sr no:playernMae
