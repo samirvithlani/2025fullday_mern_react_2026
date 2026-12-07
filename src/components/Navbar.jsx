@@ -41,6 +41,16 @@ export const Navbar = () => {
               Teams
             </Link>
           </li>
+          <li class="nav-item">
+            <Link class="nav-link" to="/usestatedemo1">
+              Use StateDemo1
+            </Link>
+          </li>
+          <li class="nav-item">
+            <Link class="nav-link" to="/usestatedemo2">
+              Use StateDemo2
+            </Link>
+          </li>
         </ul>
       </div>
     </nav>

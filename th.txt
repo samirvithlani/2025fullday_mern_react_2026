@@ -143,3 +143,23 @@ if no trophy 0: No trophy
 :
 player table:
 sr no:playernMae
+
+Virtual DOM:
+docuemnt object moddle: html
+
+react js ---> vdom:
+
+
+10,000 --> DOM --> color update -->
+full object
+
+function based compnent: hook introduce:
+all hooks name starts with use
+
+
+
+track -->50 log>
+
+10 checkpoint -->
+
+1 -->1to50 ---->2 -->1 to50
