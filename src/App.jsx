@@ -21,6 +21,7 @@ import { Teams } from './components/Teams'
 import { TeamDetail } from './components/TeamDetail'
 import { UseStateDemo1 } from './components/UseStateDemo1'
 import { UseStateDemo2 } from './components/UseStateDemo2'
+import { StudentList } from './components/StudentList'
 //import './App.css'
 
 function App() {
@@ -40,6 +41,7 @@ function App() {
           <Route path='/teams' element ={<Teams/>}></Route>
           <Route path='/usestatedemo1' element ={<UseStateDemo1/>}></Route>
         <Route path='/usestatedemo2' element ={<UseStateDemo2/>}></Route>
+        <Route path='/studentlist' element = {<StudentList/>}></Route>
 
           {/* <Route path='/*' element ={<h1>ERROR 404</h1>}></Route> */}
           <Route path='/*' element ={<Error404/>}></Route>

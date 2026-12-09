@@ -51,6 +51,11 @@ export const Navbar = () => {
               Use StateDemo2
             </Link>
           </li>
+          <li class="nav-item">
+            <Link class="nav-link" to="/studentlist">
+              Student List
+            </Link>
+          </li>
         </ul>
       </div>
     </nav>
