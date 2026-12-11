@@ -17,9 +17,16 @@ export const StudentList = () => {
 
     setStudents(students.filter((stu)=>stu.id!=id))
   }
+
+  const sortData = ()=>{
+    students.sort((a,b)=>a.age-b.age)
+    //setStudents(dataAfterSort)
+    setStudents([...students])
+  }
   return (
     <div style={{ textAlign: "center" }}>
       <h1>Student LIst</h1>
+      <button className="btn btn-primary" onClick={sortData}>SORT</button>
       <h2>{students.length ==0 && "No records found"}</h2>
       <table className="table table-dark">
         <thead>
