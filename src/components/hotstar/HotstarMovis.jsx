@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { MyButton } from "../MyButton";
 
 export const HotstarMovis = () => {
   return (
@@ -17,6 +18,8 @@ export const HotstarMovis = () => {
         </li>
         
       </ul>
+
+      <MyButton class="btn btn-danger" title="watch"></MyButton>
     </div>
   );
 };
