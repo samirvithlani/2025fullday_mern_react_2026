@@ -166,3 +166,16 @@ track -->50 log>
 
 props: property
 props is read only
+
+
+Cretae component MyCard
+
+this should be as much dynamic it can accept diff colors sizes every other props to make reuable
+
+Create 1 component Names Products
+
+1 st row has 3 card of same kinf
+2 nd row has 3 card of same kind but diff from first
+
+use grid of display flex
+
