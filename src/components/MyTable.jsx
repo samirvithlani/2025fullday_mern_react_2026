@@ -1,7 +1,7 @@
 import React from 'react'
 
 export const MyTable = (props) => {
-    //{cols:[]}
+    //{cols:[],data:[{},{},{},{}]}
   return (
     <table className={props.class || "table"}>
         <thead>
@@ -13,6 +13,19 @@ export const MyTable = (props) => {
               }  
             </tr>
         </thead>
+        <tbody>
+              {
+                props.data.map((r)=>{ 
+                  return <tr>
+                    {
+                      props.cols.map((d)=>{ 
+                        return<td>{r[d]}</td>
+                      })
+                    }
+                  </tr>
+                })
+              }
+        </tbody>
     </table>
   )
 }
