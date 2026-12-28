@@ -11,6 +11,9 @@ export const MyTable = (props) => {
                     return<th>{c}</th>
                 })
               }  
+              {
+                props.actions && <th>ACTION</th>
+              }
             </tr>
         </thead>
         <tbody>
@@ -22,6 +25,21 @@ export const MyTable = (props) => {
                         return<td>{r[d]}</td>
                       })
                     }
+                    {
+                      props.actions && (
+                        <td>
+                          {
+                            props.actions.map((a)=>{
+                              return<button onClick={()=>{a.funName()}} className={a.class}>
+                                  {a.lable}
+                              </button>
+                            })
+                          }
+                        </td>
+                      )
+                    }
+
+                    
                   </tr>
                 })
               }
