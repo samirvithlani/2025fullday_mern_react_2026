@@ -30,7 +30,7 @@ export const MyTable = (props) => {
                         <td>
                           {
                             props.actions.map((a)=>{
-                              return<button onClick={()=>{a.funName()}} className={a.class}>
+                              return<button onClick={()=>{a.funName(r)}} className={a.class}>
                                   {a.lable}
                               </button>
                             })

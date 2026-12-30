@@ -1,6 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { MyButton } from "../MyButton";
+import { MyCard } from "../MyCard";
+import royalLogo from "../../assets/images/royal_logo.png"
 
 export const HotstarMovis = () => {
   return (
@@ -20,6 +22,10 @@ export const HotstarMovis = () => {
       </ul>
 
       <MyButton class="btn btn-danger" title="watch"></MyButton>
+      <MyCard>
+        <p>Hello this is first card</p>
+        <img src={royalLogo}></img>
+      </MyCard>
     </div>
   );
 };
