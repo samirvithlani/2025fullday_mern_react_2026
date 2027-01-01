@@ -31,7 +31,7 @@ export const Navbar = () => {
               Movies
             </Link>
           </li>
-          <li class="nav-item">
+          {/* <li class="nav-item">
             <Link class="nav-link" to="/shows">
               Shows
             </Link>
@@ -79,6 +79,11 @@ export const Navbar = () => {
           <li class="nav-item">
             <Link class="nav-link" to="/books">
               Books
+            </Link>
+          </li> */}
+          <li class="nav-item">
+            <Link class="nav-link" to="/formdemo1">
+              FOrm Demo 1
             </Link>
           </li>
         </ul>

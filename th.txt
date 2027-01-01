@@ -179,3 +179,12 @@ Create 1 component Names Products
 
 use grid of display flex
 
+npm i react-hook-form
+
+
+handleSubmit = (cb)=>{
+
+  //form data process
+  /json object
+  cb(object)
+}
